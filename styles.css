@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(63, 186, 235);   /* cor de fundo da pagina */
+}
+
+.Ficha_1{
+    position:absolute;   /* posicao absoluta da div */
+    width: 300px;     /* largura da div */
+    height: 160px;     /* altura da div */
+    border: solid red;    /* borda da div em vermelho*/
+    margin-left: -7px;     /* margem esquerda da div */
+}
+
+
+
+.Ficha_2{
+    position:absolute;  /* posicao absoluta da div */
+    width: 300px;    /* largura da div */
+    height: 100px;   /* altura da div */
+    border: solid red;   /* borda da div em vermelho */
+    margin-left: -7px;   /* margem esquerda da div */
+    margin-top: 200px;   /* margem superior da div */
+}

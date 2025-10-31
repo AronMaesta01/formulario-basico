@@ -1,0 +1,58 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1> Ficha de informacoes</h1>
+    <h1>Cadastro do novo funcionario</h1>
+    <div class="Ficha_1"></div>
+    <div class="Ficha_2"></div>  
+
+
+    <script>
+//coleta de dados
+const fichanovofuncionario = {             //criacao do objeto imutavel
+    nome: window.prompt("Digite o nome do funcionario:"),    //criacao do objeto 
+    idade: Number.parseInt(window.prompt("Digite a idade do funcionario:")),    //criacao do objeto 
+    endereco: {     //criacao do objeto dentro do objeto
+        rua: window.prompt("Digite a rua do funcionario:"),    //criacao do objeto
+        numero: Number.parseInt(window.prompt("Digite o numero da casa do funcionario:")),   //criacao do objeto 
+        cidade: window.prompt("Digite a cidade do funcionario:"),   //criacao do objeto 
+        bairro: window.prompt("Digite o bairro do funcionario:"),   //criacao do objeto 
+        cep: window.prompt("Digite o cep do funcionario:")   //criacao do objeto 
+    },
+    telfones: {   //criacao do objeto dentro do objeto
+
+        telefoneContato: window.prompt("Digite o telefone de contato do funcionario:"),   //criacao do objeto 
+        telefoneEmergencia: window.prompt("Digite o telefone de emergencia do funcionario:")    //criacao do objeto 
+    }
+};
+
+    //mostrando o objeto de forma separada
+    document.write("nome: " + fichanovofuncionario.nome + "<br>");     //mostrando o objeto
+    document.write("idade: " + fichanovofuncionario.idade + "<br>");   //mostrando o objeto
+    document.write("rua: " +  fichanovofuncionario.endereco.rua + "<br>");      //mostrando o objeto
+    document.write("numero: " + fichanovofuncionario.endereco.numero + "<br>");    //mostrando o objeto
+    document.write("cidade: " + fichanovofuncionario.endereco.cidade + "<br>");     //mostrando o objeto
+    document.write("bairro: " + fichanovofuncionario.endereco.bairro + "<br>");     //mostrando o objeto
+    document.write("cep: " + fichanovofuncionario.endereco.cep + "<br>");
+    document.write("telefone de contato: " + fichanovofuncionario.telfones.telefoneContato + "<br>");   //mostrando o objeto
+    document.write("telefone de emergencia: " + fichanovofuncionario.telfones.telefoneEmergencia + "<br> <br> <br>");   //mostrando o objeto
+
+
+
+    if (fichanovofuncionario.idade - 50 >= 0) {   //condicao para saber se o funcionario ja tem direito a ferias bonus, se tiver 50 anos ou mais
+        document.write("Esse ano voce ganha ferias");       //se a condicao for verdadeira mostrará
+    } else {   //se a condicao for falsa, ou seja, o funcionario tem menos de 50 anos
+        var falta = 50 - fichanovofuncionario.idade;    //variavel que calcula quantos anos faltam para o funcionario ter direito a ferias bonus, subtraindo 50 pela idade do funcionario
+        document.write("Faltam " + falta + " anos para sua ferias bonus");     //mostrando a variavel falta
+    }
+
+    </script>
+
+</body>
+</html>
